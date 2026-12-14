@@ -1,167 +1,170 @@
-2026-12-13 00:56:00,609 [INFO] ============================================================
-2026-12-13 00:56:00,609 [INFO] Market Intelligence Agent — START
-2026-12-13 00:56:00,609 [INFO] Tidspunkt: 2026-12-13T00:56:00.609230
-2026-12-13 00:56:00,609 [INFO] ============================================================
-2026-12-13 00:56:00,609 [INFO] Tilstand: live scraping
-2026-12-13 00:56:01,091 [INFO] ━━ Scraping 3 ━━
-2026-12-13 00:56:01,143 [INFO] Fetching: https://www.3.dk/abonnementer/
-2026-12-13 00:56:09,831 [INFO]   3: 0 abonnementer, 0 VAS
-2026-12-13 00:56:09,870 [INFO] Fetching: https://www.3.dk/internet/
-2026-12-13 00:56:18,011 [INFO]   3: 0 internetprodukter
-2026-12-13 00:56:18,052 [INFO] Fetching: https://www.3.dk/shop/mobiler/
-2026-12-13 00:56:32,750 [INFO]   3: 20 devices
-2026-12-13 00:56:32,750 [INFO] ━━ Scraping OiSTER ━━
-2026-12-13 00:56:32,793 [INFO] Fetching: https://oister.dk/abonnementer/
-2026-12-13 00:56:40,631 [INFO]   OiSTER: 0 abonnementer, 0 VAS
-2026-12-13 00:56:40,671 [INFO] Fetching: https://oister.dk/internet/
-2026-12-13 00:56:50,199 [INFO]   OiSTER: 1 internetprodukter
-2026-12-13 00:56:50,242 [INFO] Fetching: https://oister.dk/kundeshop/mobiler/
-2026-12-13 00:57:05,179 [INFO]   OiSTER: 0 devices
-2026-12-13 00:57:05,180 [INFO] ━━ Scraping Flexii ━━
-2026-12-13 00:57:05,221 [INFO] Fetching: https://flexii.dk/abonnementer/
-2026-12-13 00:57:15,044 [INFO]   Flexii: 0 abonnementer, 0 VAS
-2026-12-13 00:57:15,085 [INFO] Fetching: https://flexii.dk/internet/
-2026-12-13 00:57:23,288 [INFO]   Flexii: 0 internetprodukter
-2026-12-13 00:57:23,289 [INFO] ━━ Scraping Telenor ━━
-2026-12-13 00:57:23,331 [INFO] Fetching: https://www.telenor.dk/mobilabonnement/
-2026-12-13 00:57:31,698 [INFO]   Telenor: 0 abonnementer, 1 VAS
-2026-12-13 00:57:31,741 [INFO] Fetching: https://www.telenor.dk/internet/mobilt-bredbaand/
-2026-12-13 00:57:39,763 [INFO]   Telenor: 0 internetprodukter
-2026-12-13 00:57:39,805 [INFO] Fetching: https://www.telenor.dk/shop/mobiler/
-2026-12-13 00:58:09,818 [WARNING] Failed to fetch https://www.telenor.dk/shop/mobiler/: Page.goto: Timeout 30000ms exceeded.
+2026-12-14 00:35:11,508 [INFO] ============================================================
+2026-12-14 00:35:11,508 [INFO] Market Intelligence Agent — START
+2026-12-14 00:35:11,508 [INFO] Tidspunkt: 2026-12-14T00:35:11.508548
+2026-12-14 00:35:11,508 [INFO] ============================================================
+2026-12-14 00:35:11,508 [INFO] Tilstand: live scraping
+2026-12-14 00:35:11,894 [INFO] ━━ Scraping 3 ━━
+2026-12-14 00:35:11,946 [INFO] Fetching: https://www.3.dk/abonnementer/
+2026-12-14 00:35:21,039 [INFO]   3: 0 abonnementer, 0 VAS
+2026-12-14 00:35:21,079 [INFO] Fetching: https://www.3.dk/internet/
+2026-12-14 00:35:29,263 [INFO]   3: 0 internetprodukter
+2026-12-14 00:35:29,305 [INFO] Fetching: https://www.3.dk/shop/mobiler/
+2026-12-14 00:35:44,152 [INFO]   3: 20 devices
+2026-12-14 00:35:44,152 [INFO] ━━ Scraping OiSTER ━━
+2026-12-14 00:35:44,200 [INFO] Fetching: https://oister.dk/abonnementer/
+2026-12-14 00:35:52,267 [INFO]   OiSTER: 0 abonnementer, 0 VAS
+2026-12-14 00:35:52,305 [INFO] Fetching: https://oister.dk/internet/
+2026-12-14 00:36:01,548 [INFO]   OiSTER: 1 internetprodukter
+2026-12-14 00:36:01,589 [INFO] Fetching: https://oister.dk/kundeshop/mobiler/
+2026-12-14 00:36:17,158 [INFO]   OiSTER: 0 devices
+2026-12-14 00:36:17,158 [INFO] ━━ Scraping Flexii ━━
+2026-12-14 00:36:17,197 [INFO] Fetching: https://flexii.dk/abonnementer/
+2026-12-14 00:36:25,996 [INFO]   Flexii: 0 abonnementer, 0 VAS
+2026-12-14 00:36:26,035 [INFO] Fetching: https://flexii.dk/internet/
+2026-12-14 00:36:34,886 [INFO]   Flexii: 0 internetprodukter
+2026-12-14 00:36:34,886 [INFO] ━━ Scraping Telenor ━━
+2026-12-14 00:36:34,929 [INFO] Fetching: https://www.telenor.dk/mobilabonnement/
+2026-12-14 00:36:43,406 [INFO]   Telenor: 0 abonnementer, 1 VAS
+2026-12-14 00:36:43,447 [INFO] Fetching: https://www.telenor.dk/internet/mobilt-bredbaand/
+2026-12-14 00:36:51,427 [INFO]   Telenor: 0 internetprodukter
+2026-12-14 00:36:51,469 [INFO] Fetching: https://www.telenor.dk/shop/mobiler/
+2026-12-14 00:37:21,484 [WARNING] Failed to fetch https://www.telenor.dk/shop/mobiler/: Page.goto: Timeout 30000ms exceeded.
 Call log:
   - navigating to "https://www.telenor.dk/shop/mobiler/", waiting until "domcontentloaded"
 
-2026-12-13 00:58:09,825 [INFO] ━━ Scraping YouSee ━━
-2026-12-13 00:58:09,857 [INFO] Fetching: https://yousee.dk/mobil/abonnementer/
-2026-12-13 00:58:19,118 [INFO]   YouSee: 4 abonnementer, 1 VAS
-2026-12-13 00:58:19,155 [INFO] Fetching: https://yousee.dk/internet/mobilt/
-2026-12-13 00:58:27,880 [INFO]   YouSee: 0 internetprodukter
-2026-12-13 00:58:27,917 [INFO] Fetching: https://yousee.dk/shop/mobiltelefoner/
-2026-12-13 00:58:45,181 [WARNING] Failed to fetch https://yousee.dk/shop/mobiltelefoner/: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://yousee.dk/shop/mobiltelefoner/
+2026-12-14 00:37:21,490 [INFO] ━━ Scraping YouSee ━━
+2026-12-14 00:37:21,525 [INFO] Fetching: https://yousee.dk/mobil/abonnementer/
+2026-12-14 00:37:30,682 [INFO]   YouSee: 4 abonnementer, 1 VAS
+2026-12-14 00:37:30,728 [INFO] Fetching: https://yousee.dk/internet/mobilt/
+2026-12-14 00:37:40,155 [INFO]   YouSee: 0 internetprodukter
+2026-12-14 00:37:40,196 [INFO] Fetching: https://yousee.dk/shop/mobiltelefoner/
+2026-12-14 00:37:59,745 [WARNING] Failed to fetch https://yousee.dk/shop/mobiltelefoner/: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://yousee.dk/shop/mobiltelefoner/
 Call log:
   - navigating to "https://yousee.dk/shop/mobiltelefoner/", waiting until "domcontentloaded"
 
-2026-12-13 00:58:45,189 [INFO] ━━ Scraping Norlys ━━
-2026-12-13 00:58:45,229 [INFO] Fetching: https://norlys.dk/mobil/
-2026-12-13 00:58:54,967 [INFO]   Norlys: 0 abonnementer, 4 VAS
-2026-12-13 00:58:55,009 [INFO] Fetching: https://norlys.dk/internet/
-2026-12-13 00:59:05,014 [INFO]   Norlys: 1 internetprodukter
-2026-12-13 00:59:05,057 [INFO] Fetching: https://shop.norlys.dk/privat/webshop/mobiler/
-2026-12-13 00:59:49,387 [INFO]   'Load more' klik #1
-2026-12-13 00:59:51,805 [INFO]   'Load more' klik #2
-2026-12-13 00:59:54,224 [INFO]   'Load more' klik #3
-2026-12-13 00:59:56,672 [INFO]   'Load more' klik #4
-2026-12-13 00:59:59,083 [INFO]   'Load more' klik #5
-2026-12-13 01:00:01,514 [INFO]   'Load more' klik #6
-2026-12-13 01:00:03,897 [INFO]   'Load more' klik #7
-2026-12-13 01:00:06,280 [INFO]   'Load more' klik #8
-2026-12-13 01:00:08,665 [INFO]   'Load more' klik #9
-2026-12-13 01:00:11,051 [INFO]   'Load more' klik #10
-2026-12-13 01:00:13,431 [INFO]   'Load more' klik #11
-2026-12-13 01:00:15,814 [INFO]   'Load more' klik #12
-2026-12-13 01:00:18,198 [INFO]   'Load more' klik #13
-2026-12-13 01:00:20,580 [INFO]   'Load more' klik #14
-2026-12-13 01:00:22,963 [INFO]   'Load more' klik #15
-2026-12-13 01:00:22,977 [INFO]   Norlys: 44 devices
-2026-12-13 01:00:22,977 [INFO] ━━ Scraping CBB ━━
-2026-12-13 01:00:23,035 [INFO] Fetching: https://www.cbb.dk/abonnementer/
-2026-12-13 01:00:30,492 [INFO]   CBB: 0 abonnementer, 0 VAS
-2026-12-13 01:00:30,530 [INFO] Fetching: https://www.cbb.dk/internet/
-2026-12-13 01:00:37,494 [INFO]   CBB: 0 internetprodukter
-2026-12-13 01:00:37,532 [INFO] Fetching: https://www.cbb.dk/shop/mobiltelefoner/
-2026-12-13 01:00:50,295 [INFO]   CBB: 0 devices
-2026-12-13 01:00:50,295 [INFO] ━━ Scraping Telmore ━━
-2026-12-13 01:00:50,331 [INFO] Fetching: https://www.telmore.dk/abonnementer/
-2026-12-13 01:00:59,243 [INFO]   Telmore: 0 abonnementer, 0 VAS
-2026-12-13 01:00:59,283 [INFO] Fetching: https://www.telmore.dk/internet/
-2026-12-13 01:01:07,939 [INFO]   Telmore: 0 internetprodukter
-2026-12-13 01:01:07,982 [INFO] Fetching: https://www.telmore.dk/shop/mobiltelefoner/
-2026-12-13 01:01:26,053 [INFO]   Telmore: 37 devices
-2026-12-13 01:01:26,053 [INFO] ━━ Scraping Eesy ━━
-2026-12-13 01:01:26,097 [INFO] Fetching: https://eesy.dk/abonnementer/
-2026-12-13 01:01:33,141 [INFO]   Eesy: 0 abonnementer, 0 VAS
-2026-12-13 01:01:33,178 [INFO] Fetching: https://eesy.dk/internet/
-2026-12-13 01:01:40,362 [INFO]   Eesy: 0 internetprodukter
-2026-12-13 01:01:40,362 [INFO] ━━ Scraping CallMe ━━
-2026-12-13 01:01:40,398 [INFO] Fetching: https://callme.dk/abonnementer/
-2026-12-13 01:01:51,226 [INFO]   CallMe: 0 abonnementer, 6 VAS
-2026-12-13 01:01:51,270 [INFO] Fetching: https://callme.dk/internet/
-2026-12-13 01:02:01,613 [INFO]   CallMe: 0 internetprodukter
-2026-12-13 01:02:01,656 [INFO] Fetching: https://callme.dk/webshop/mobiler/
-2026-12-13 01:02:19,423 [INFO]   CallMe: 53 devices
-2026-12-13 01:02:19,486 [INFO]   3 / subscriptions: bruger baseline (9 rækker)
-2026-12-13 01:02:19,486 [INFO]   3 / internet: bruger baseline (5 rækker)
-2026-12-13 01:02:19,486 [INFO]   3 / hardware: live data (20 rækker)
-2026-12-13 01:02:19,486 [INFO]   3 / vas: bruger baseline (4 rækker)
-2026-12-13 01:02:19,486 [INFO]   OiSTER / subscriptions: bruger baseline (8 rækker)
-2026-12-13 01:02:19,486 [INFO]   OiSTER / internet: live data (1 rækker)
-2026-12-13 01:02:19,486 [INFO]   OiSTER / vas: bruger baseline (5 rækker)
-2026-12-13 01:02:19,486 [INFO]   Telenor / subscriptions: bruger baseline (7 rækker)
-2026-12-13 01:02:19,486 [INFO]   Telenor / internet: bruger baseline (5 rækker)
-2026-12-13 01:02:19,486 [INFO]   Telenor / vas: live data (1 rækker)
-2026-12-13 01:02:19,486 [INFO]   YouSee / subscriptions: live data (4 rækker)
-2026-12-13 01:02:19,486 [INFO]   YouSee / internet: bruger baseline (6 rækker)
-2026-12-13 01:02:19,486 [INFO]   YouSee / vas: live data (1 rækker)
-2026-12-13 01:02:19,487 [INFO]   Norlys / subscriptions: bruger baseline (8 rækker)
-2026-12-13 01:02:19,487 [INFO]   Norlys / internet: live data (1 rækker)
-2026-12-13 01:02:19,487 [INFO]   Norlys / hardware: live data (44 rækker)
-2026-12-13 01:02:19,487 [INFO]   Norlys / vas: live data (4 rækker)
-2026-12-13 01:02:19,487 [INFO]   CBB / subscriptions: bruger baseline (6 rækker)
-2026-12-13 01:02:19,487 [INFO]   CBB / internet: bruger baseline (6 rækker)
-2026-12-13 01:02:19,487 [INFO]   CBB / vas: bruger baseline (7 rækker)
-2026-12-13 01:02:19,487 [INFO]   Telmore / subscriptions: bruger baseline (8 rækker)
-2026-12-13 01:02:19,487 [INFO]   Telmore / internet: bruger baseline (6 rækker)
-2026-12-13 01:02:19,487 [INFO]   Telmore / hardware: live data (37 rækker)
-2026-12-13 01:02:19,487 [INFO]   Telmore / vas: bruger baseline (7 rækker)
-2026-12-13 01:02:19,487 [INFO]   Eesy / subscriptions: bruger baseline (3 rækker)
-2026-12-13 01:02:19,487 [INFO]   Eesy / internet: bruger baseline (1 rækker)
-2026-12-13 01:02:19,487 [INFO]   CallMe / subscriptions: bruger baseline (8 rækker)
-2026-12-13 01:02:19,487 [INFO]   CallMe / internet: bruger baseline (4 rækker)
-2026-12-13 01:02:19,487 [INFO]   CallMe / hardware: live data (53 rækker)
-2026-12-13 01:02:19,487 [INFO]   CallMe / vas: live data (6 rækker)
-2026-12-13 01:02:19,490 [INFO] Sammenligner med snapshot fra: 2026-12-12
-2026-12-13 01:02:19,491 [INFO] Henter nyheder…
-2026-12-13 01:02:19,491 [INFO] Henter nyheder fra danske medier…
-2026-12-13 01:02:19,923 [WARNING]   Computerworld RSS fejl: HTTP Error 404: Not Found
-2026-12-13 01:02:20,495 [WARNING]   Version2 RSS fejl: HTTP Error 404: Not Found
-2026-12-13 01:02:20,789 [INFO]   Finans: 0 artikler hentet
-2026-12-13 01:02:20,790 [INFO]   Finans: 0 operatør-matches
-2026-12-13 01:02:21,197 [INFO]   Børsen: 50 artikler hentet
-2026-12-13 01:02:21,198 [INFO]   Børsen: 0 operatør-matches
-2026-12-13 01:02:22,349 [WARNING]   TV2 Business RSS fejl: HTTP Error 404: Not Found
-2026-12-13 01:02:22,350 [INFO]   Danske medier total: 0 artikler
-2026-12-13 01:02:22,350 [INFO] Henter pressemeddelelser fra Mynewsdesk…
-2026-12-13 01:02:22,769 [WARNING]   Mynewsdesk fejl for 3: HTTP Error 404: Not Found
-2026-12-13 01:02:23,222 [WARNING]   Mynewsdesk fejl for Telenor: HTTP Error 404: Not Found
-2026-12-13 01:02:23,630 [WARNING]   Mynewsdesk fejl for YouSee: HTTP Error 404: Not Found
-2026-12-13 01:02:24,044 [WARNING]   Mynewsdesk fejl for Norlys: HTTP Error 404: Not Found
-2026-12-13 01:02:24,451 [WARNING]   Mynewsdesk fejl for CBB: HTTP Error 404: Not Found
-2026-12-13 01:02:24,851 [WARNING]   Mynewsdesk fejl for Telmore: HTTP Error 404: Not Found
-2026-12-13 01:02:24,853 [INFO]   Mynewsdesk total: 0 artikler
-2026-12-13 01:02:24,853 [INFO] Henter nyheder fra operatørers presserum…
-2026-12-13 01:02:27,970 [INFO]   Telenor presserum: 0 artikler (af 0 links)
-2026-12-13 01:02:31,416 [INFO]   YouSee presserum: 0 artikler (af 0 links)
-2026-12-13 01:02:34,358 [INFO]   Norlys presserum: 0 artikler (af 0 links)
-2026-12-13 01:02:37,318 [INFO]   3 presserum: 0 artikler (af 0 links)
-2026-12-13 01:02:40,817 [INFO]   Telmore presserum: 0 artikler (af 0 links)
-2026-12-13 01:02:42,689 [INFO]   CBB presserum: 0 artikler (af 0 links)
-2026-12-13 01:02:42,722 [INFO] Henter nyheder fra Google News (fallback)…
-2026-12-13 01:02:46,077 [INFO] Nyheder i alt: 0 artikler (efter cap)
-2026-12-13 01:02:46,077 [INFO] Nyheder i alt: 0 artikler
-2026-12-13 01:02:46,077 [INFO] Henter roaming-data…
-2026-12-13 01:02:51,906 [INFO]   Telenor: 52 ekstra lande, 105 total
-2026-12-13 01:02:58,971 [INFO]   3: 0 ekstra lande, 100 total
-2026-12-13 01:03:07,396 [INFO]   Norlys: 69 ekstra lande, 80 total
-2026-12-13 01:03:37,407 [WARNING]   Roaming-fejl for YouSee: Page.goto: Timeout 30000ms exceeded.
+2026-12-14 00:37:59,750 [INFO] ━━ Scraping Norlys ━━
+2026-12-14 00:37:59,788 [INFO] Fetching: https://norlys.dk/mobil/
+2026-12-14 00:38:09,490 [INFO]   Norlys: 0 abonnementer, 4 VAS
+2026-12-14 00:38:09,533 [INFO] Fetching: https://norlys.dk/internet/
+2026-12-14 00:38:18,749 [INFO]   Norlys: 1 internetprodukter
+2026-12-14 00:38:18,791 [INFO] Fetching: https://shop.norlys.dk/privat/webshop/mobiler/
+2026-12-14 00:39:03,869 [INFO]   'Load more' klik #1
+2026-12-14 00:39:06,288 [INFO]   'Load more' klik #2
+2026-12-14 00:39:08,706 [INFO]   'Load more' klik #3
+2026-12-14 00:39:11,368 [INFO]   'Load more' klik #4
+2026-12-14 00:39:13,779 [INFO]   'Load more' klik #5
+2026-12-14 00:39:16,211 [INFO]   'Load more' klik #6
+2026-12-14 00:39:18,595 [INFO]   'Load more' klik #7
+2026-12-14 00:39:20,978 [INFO]   'Load more' klik #8
+2026-12-14 00:39:23,394 [INFO]   'Load more' klik #9
+2026-12-14 00:39:25,780 [INFO]   'Load more' klik #10
+2026-12-14 00:39:28,177 [INFO]   'Load more' klik #11
+2026-12-14 00:39:30,561 [INFO]   'Load more' klik #12
+2026-12-14 00:39:32,961 [INFO]   'Load more' klik #13
+2026-12-14 00:39:35,346 [INFO]   'Load more' klik #14
+2026-12-14 00:39:37,728 [INFO]   'Load more' klik #15
+2026-12-14 00:39:37,743 [INFO]   Norlys: 43 devices
+2026-12-14 00:39:37,743 [INFO] ━━ Scraping CBB ━━
+2026-12-14 00:39:37,801 [INFO] Fetching: https://www.cbb.dk/abonnementer/
+2026-12-14 00:39:45,872 [INFO]   CBB: 0 abonnementer, 0 VAS
+2026-12-14 00:39:45,914 [INFO] Fetching: https://www.cbb.dk/internet/
+2026-12-14 00:39:53,769 [INFO]   CBB: 1 internetprodukter
+2026-12-14 00:39:53,811 [INFO] Fetching: https://www.cbb.dk/shop/mobiltelefoner/
+2026-12-14 00:40:08,277 [INFO]   CBB: 20 devices
+2026-12-14 00:40:08,277 [INFO] ━━ Scraping Telmore ━━
+2026-12-14 00:40:08,319 [INFO] Fetching: https://www.telmore.dk/abonnementer/
+2026-12-14 00:40:17,774 [INFO]   Telmore: 0 abonnementer, 0 VAS
+2026-12-14 00:40:17,814 [INFO] Fetching: https://www.telmore.dk/internet/
+2026-12-14 00:40:26,752 [INFO]   Telmore: 0 internetprodukter
+2026-12-14 00:40:26,793 [INFO] Fetching: https://www.telmore.dk/shop/mobiltelefoner/
+2026-12-14 00:40:44,896 [INFO]   Telmore: 37 devices
+2026-12-14 00:40:44,896 [INFO] ━━ Scraping Eesy ━━
+2026-12-14 00:40:44,955 [INFO] Fetching: https://eesy.dk/abonnementer/
+2026-12-14 00:40:51,597 [INFO]   Eesy: 0 abonnementer, 0 VAS
+2026-12-14 00:40:51,633 [INFO] Fetching: https://eesy.dk/internet/
+2026-12-14 00:40:59,033 [INFO]   Eesy: 0 internetprodukter
+2026-12-14 00:40:59,033 [INFO] ━━ Scraping CallMe ━━
+2026-12-14 00:40:59,069 [INFO] Fetching: https://callme.dk/abonnementer/
+2026-12-14 00:41:10,375 [INFO]   CallMe: 0 abonnementer, 6 VAS
+2026-12-14 00:41:10,414 [INFO] Fetching: https://callme.dk/internet/
+2026-12-14 00:41:20,463 [INFO]   CallMe: 0 internetprodukter
+2026-12-14 00:41:20,503 [INFO] Fetching: https://callme.dk/webshop/mobiler/
+2026-12-14 00:41:38,220 [INFO]   CallMe: 53 devices
+2026-12-14 00:41:38,277 [INFO]   3 / subscriptions: bruger baseline (9 rækker)
+2026-12-14 00:41:38,277 [INFO]   3 / internet: bruger baseline (5 rækker)
+2026-12-14 00:41:38,277 [INFO]   3 / hardware: live data (20 rækker)
+2026-12-14 00:41:38,277 [INFO]   3 / vas: bruger baseline (4 rækker)
+2026-12-14 00:41:38,277 [INFO]   OiSTER / subscriptions: bruger baseline (8 rækker)
+2026-12-14 00:41:38,277 [INFO]   OiSTER / internet: live data (1 rækker)
+2026-12-14 00:41:38,277 [INFO]   OiSTER / vas: bruger baseline (5 rækker)
+2026-12-14 00:41:38,277 [INFO]   Telenor / subscriptions: bruger baseline (7 rækker)
+2026-12-14 00:41:38,277 [INFO]   Telenor / internet: bruger baseline (5 rækker)
+2026-12-14 00:41:38,277 [INFO]   Telenor / vas: live data (1 rækker)
+2026-12-14 00:41:38,277 [INFO]   YouSee / subscriptions: live data (4 rækker)
+2026-12-14 00:41:38,277 [INFO]   YouSee / internet: bruger baseline (6 rækker)
+2026-12-14 00:41:38,277 [INFO]   YouSee / vas: live data (1 rækker)
+2026-12-14 00:41:38,277 [INFO]   Norlys / subscriptions: bruger baseline (8 rækker)
+2026-12-14 00:41:38,277 [INFO]   Norlys / internet: live data (1 rækker)
+2026-12-14 00:41:38,277 [INFO]   Norlys / hardware: live data (43 rækker)
+2026-12-14 00:41:38,277 [INFO]   Norlys / vas: live data (4 rækker)
+2026-12-14 00:41:38,278 [INFO]   CBB / subscriptions: bruger baseline (6 rækker)
+2026-12-14 00:41:38,278 [INFO]   CBB / internet: live data (1 rækker)
+2026-12-14 00:41:38,278 [INFO]   CBB / hardware: live data (20 rækker)
+2026-12-14 00:41:38,278 [INFO]   CBB / vas: bruger baseline (7 rækker)
+2026-12-14 00:41:38,278 [INFO]   Telmore / subscriptions: bruger baseline (8 rækker)
+2026-12-14 00:41:38,278 [INFO]   Telmore / internet: bruger baseline (6 rækker)
+2026-12-14 00:41:38,278 [INFO]   Telmore / hardware: live data (37 rækker)
+2026-12-14 00:41:38,278 [INFO]   Telmore / vas: bruger baseline (7 rækker)
+2026-12-14 00:41:38,278 [INFO]   Eesy / subscriptions: bruger baseline (3 rækker)
+2026-12-14 00:41:38,278 [INFO]   Eesy / internet: bruger baseline (1 rækker)
+2026-12-14 00:41:38,278 [INFO]   CallMe / subscriptions: bruger baseline (8 rækker)
+2026-12-14 00:41:38,278 [INFO]   CallMe / internet: bruger baseline (4 rækker)
+2026-12-14 00:41:38,278 [INFO]   CallMe / hardware: live data (53 rækker)
+2026-12-14 00:41:38,278 [INFO]   CallMe / vas: live data (6 rækker)
+2026-12-14 00:41:38,281 [INFO] Sammenligner med snapshot fra: 2026-12-13
+2026-12-14 00:41:38,282 [INFO] Henter nyheder…
+2026-12-14 00:41:38,282 [INFO] Henter nyheder fra danske medier…
+2026-12-14 00:41:38,744 [WARNING]   Computerworld RSS fejl: HTTP Error 404: Not Found
+2026-12-14 00:41:39,165 [WARNING]   Version2 RSS fejl: HTTP Error 404: Not Found
+2026-12-14 00:41:39,490 [INFO]   Finans: 0 artikler hentet
+2026-12-14 00:41:39,490 [INFO]   Finans: 0 operatør-matches
+2026-12-14 00:41:39,908 [INFO]   Børsen: 50 artikler hentet
+2026-12-14 00:41:39,908 [INFO]   Børsen: 1 operatør-matches
+2026-12-14 00:41:40,864 [WARNING]   TV2 Business RSS fejl: HTTP Error 404: Not Found
+2026-12-14 00:41:40,865 [INFO]   Danske medier total: 1 artikler
+2026-12-14 00:41:40,865 [INFO] Henter pressemeddelelser fra Mynewsdesk…
+2026-12-14 00:41:41,293 [WARNING]   Mynewsdesk fejl for 3: HTTP Error 404: Not Found
+2026-12-14 00:41:41,769 [WARNING]   Mynewsdesk fejl for Telenor: HTTP Error 404: Not Found
+2026-12-14 00:41:42,173 [WARNING]   Mynewsdesk fejl for YouSee: HTTP Error 404: Not Found
+2026-12-14 00:41:42,589 [WARNING]   Mynewsdesk fejl for Norlys: HTTP Error 404: Not Found
+2026-12-14 00:41:42,968 [WARNING]   Mynewsdesk fejl for CBB: HTTP Error 404: Not Found
+2026-12-14 00:41:43,375 [WARNING]   Mynewsdesk fejl for Telmore: HTTP Error 404: Not Found
+2026-12-14 00:41:43,376 [INFO]   Mynewsdesk total: 0 artikler
+2026-12-14 00:41:43,376 [INFO] Henter nyheder fra operatørers presserum…
+2026-12-14 00:41:46,596 [INFO]   Telenor presserum: 0 artikler (af 0 links)
+2026-12-14 00:41:50,031 [INFO]   YouSee presserum: 0 artikler (af 0 links)
+2026-12-14 00:41:52,964 [INFO]   Norlys presserum: 0 artikler (af 0 links)
+2026-12-14 00:41:55,961 [INFO]   3 presserum: 0 artikler (af 0 links)
+2026-12-14 00:41:59,654 [INFO]   Telmore presserum: 0 artikler (af 0 links)
+2026-12-14 00:42:02,348 [INFO]   CBB presserum: 0 artikler (af 0 links)
+2026-12-14 00:42:02,392 [INFO] Henter nyheder fra Google News (fallback)…
+2026-12-14 00:42:05,095 [WARNING]   Google News fejl for Telmore: HTTP Error 429: Too Many Requests
+2026-12-14 00:42:05,753 [WARNING]   Google News fejl for CallMe: HTTP Error 429: Too Many Requests
+2026-12-14 00:42:05,754 [INFO] Nyheder i alt: 1 artikler (efter cap)
+2026-12-14 00:42:05,754 [INFO] Nyheder i alt: 1 artikler
+2026-12-14 00:42:05,754 [INFO] Henter roaming-data…
+2026-12-14 00:42:11,147 [INFO]   Telenor: 52 ekstra lande, 105 total
+2026-12-14 00:42:19,555 [INFO]   3: 0 ekstra lande, 100 total
+2026-12-14 00:42:27,659 [INFO]   Norlys: 69 ekstra lande, 80 total
+2026-12-14 00:42:57,670 [WARNING]   Roaming-fejl for YouSee: Page.goto: Timeout 30000ms exceeded.
 Call log:
   - navigating to "https://yousee.dk/roaming", waiting until "networkidle"
 
-2026-12-13 01:03:37,457 [INFO]   Roaming: 16 abonnementer hentet live
-2026-12-13 01:03:37,458 [INFO] Roaming: 16 abonnementer
-2026-12-13 01:03:37,462 [INFO] Snapshot gemt: /home/runner/work/market-intelligence/market-intelligence/data/snapshot-2026-12-13.json
-2026-12-13 01:03:37,696 [INFO] Trenddata: 277 uger
-2026-12-13 01:03:37,701 [INFO] ============================================================
-2026-12-13 01:03:37,702 [INFO] ✓ Dashboard klar: /home/runner/work/market-intelligence/market-intelligence/Claude Outputs/konkurrentovervaagning-uge50-2026.html
-2026-12-13 01:03:37,702 [INFO] Market Intelligence Agent — SLUT
-2026-12-13 01:03:37,702 [INFO] ============================================================
+2026-12-14 00:42:57,720 [INFO]   Roaming: 16 abonnementer hentet live
+2026-12-14 00:42:57,720 [INFO] Roaming: 16 abonnementer
+2026-12-14 00:42:57,724 [INFO] Snapshot gemt: /home/runner/work/market-intelligence/market-intelligence/data/snapshot-2026-12-14.json
+2026-12-14 00:42:57,964 [INFO] Trenddata: 278 uger
+2026-12-14 00:42:57,969 [INFO] ============================================================
+2026-12-14 00:42:57,969 [INFO] ✓ Dashboard klar: /home/runner/work/market-intelligence/market-intelligence/Claude Outputs/konkurrentovervaagning-uge51-2026.html
+2026-12-14 00:42:57,969 [INFO] Market Intelligence Agent — SLUT
+2026-12-14 00:42:57,969 [INFO] ============================================================
