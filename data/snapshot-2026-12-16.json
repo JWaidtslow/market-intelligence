@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T04:09:25.139743",
+  "scraped_at": "2026-12-16T19:18:43.990150",
   "week": "51",
   "year": "2026",
   "operators": {
@@ -1471,12 +1471,12 @@
         },
         {
           "operator": "Norlys",
-          "model": "Doro Leva L11s",
+          "model": "Samsung Galaxy Xcover7 5G",
           "storage": "",
-          "price_min": 1195.0,
-          "price_max": 1195.0,
+          "price_min": 1899.0,
+          "price_max": 3093.0,
           "notes": "",
-          "price_change": -298.0,
+          "price_change": 406.0,
           "price_new": false
         },
         {
@@ -1501,6 +1501,16 @@
         },
         {
           "operator": "Norlys",
+          "model": "Doro Leva L11s",
+          "storage": "",
+          "price_min": 1195.0,
+          "price_max": 1195.0,
+          "notes": "",
+          "price_change": -298.0,
+          "price_new": false
+        },
+        {
+          "operator": "Norlys",
           "model": "Samsung Galaxy S26+",
           "storage": "",
           "price_min": 8299.0,
@@ -1511,22 +1521,22 @@
         },
         {
           "operator": "Norlys",
-          "model": "Motorola Edge 70 Fusion Power",
-          "storage": "",
-          "price_min": 1599.0,
-          "price_max": 2793.0,
-          "notes": "",
-          "price_change": 106.0,
-          "price_new": false
-        },
-        {
-          "operator": "Norlys",
           "model": "Nokia 235 4G",
           "storage": "",
           "price_min": 1293.0,
           "price_max": 1293.0,
           "notes": "",
           "price_change": -200.0,
+          "price_new": false
+        },
+        {
+          "operator": "Norlys",
+          "model": "Motorola Edge 70 Fusion Power",
+          "storage": "",
+          "price_min": 1599.0,
+          "price_max": 2793.0,
+          "notes": "",
+          "price_change": 106.0,
           "price_new": false
         },
         {
@@ -1822,20 +1832,20 @@
           "operator": "CBB",
           "model": "Google Pixel 10 Pro",
           "storage": "",
-          "price_min": 999.0,
+          "price_min": 2299.0,
           "price_max": 6313.0,
           "notes": "",
-          "price_change": -814.0,
+          "price_change": 486.0,
           "price_new": false
         },
         {
           "operator": "CBB",
           "model": "Motorola G77",
           "storage": "",
-          "price_min": 999.0,
+          "price_min": 2299.0,
           "price_max": 7313.0,
           "notes": "",
-          "price_change": -814.0,
+          "price_change": 486.0,
           "price_new": false
         },
         {
@@ -2149,7 +2159,7 @@
           "price_min": 2500.0,
           "price_max": 7793.0,
           "notes": "",
-          "price_change": -2000.0,
+          "price_change": 1600.0,
           "price_new": false
         },
         {
@@ -2159,7 +2169,7 @@
           "price_min": 993.0,
           "price_max": 2700.0,
           "notes": "",
-          "price_change": -3507.0,
+          "price_change": 93.0,
           "price_new": false
         },
         {
@@ -2169,7 +2179,7 @@
           "price_min": 3999.0,
           "price_max": 5793.0,
           "notes": "",
-          "price_change": -501.0,
+          "price_change": 3099.0,
           "price_new": false
         },
         {
@@ -2179,17 +2189,7 @@
           "price_min": 999.0,
           "price_max": 3500.0,
           "notes": "",
-          "price_change": -3501.0,
-          "price_new": false
-        },
-        {
-          "operator": "Telmore",
-          "model": "Samsung Galaxy S25 FE",
-          "storage": "",
-          "price_min": 1999.0,
-          "price_max": 4000.0,
-          "notes": "",
-          "price_change": -2501.0,
+          "price_change": 99.0,
           "price_new": false
         },
         {
@@ -2199,7 +2199,7 @@
           "price_min": 7500.0,
           "price_max": 11793.0,
           "notes": "",
-          "price_change": 3000.0,
+          "price_change": 6600.0,
           "price_new": false
         },
         {
@@ -2209,7 +2209,7 @@
           "price_min": 895.0,
           "price_max": 2398.0,
           "notes": "",
-          "price_change": -3605.0,
+          "price_change": -5.0,
           "price_new": false
         },
         {
@@ -2219,7 +2219,7 @@
           "price_min": 1800.0,
           "price_max": 12293.0,
           "notes": "",
-          "price_change": -2700.0,
+          "price_change": 900.0,
           "price_new": false
         },
         {
@@ -2229,7 +2229,7 @@
           "price_min": 1500.0,
           "price_max": 11293.0,
           "notes": "",
-          "price_change": -3000.0,
+          "price_change": 600.0,
           "price_new": false
         },
         {
@@ -2239,7 +2239,7 @@
           "price_min": 1250.0,
           "price_max": 7043.0,
           "notes": "",
-          "price_change": -3250.0,
+          "price_change": 350.0,
           "price_new": false
         },
         {
@@ -2249,7 +2249,7 @@
           "price_min": 2500.0,
           "price_max": 6293.0,
           "notes": "",
-          "price_change": -2000.0,
+          "price_change": 1600.0,
           "price_new": false
         },
         {
@@ -2259,7 +2259,7 @@
           "price_min": 700.0,
           "price_max": 4493.0,
           "notes": "",
-          "price_change": -3800.0,
+          "price_change": -200.0,
           "price_new": false
         },
         {
@@ -2269,7 +2269,7 @@
           "price_min": 1500.0,
           "price_max": 12293.0,
           "notes": "",
-          "price_change": -3000.0,
+          "price_change": 600.0,
           "price_new": false
         },
         {
@@ -2279,7 +2279,7 @@
           "price_min": 2500.0,
           "price_max": 15293.0,
           "notes": "",
-          "price_change": -2000.0,
+          "price_change": 1600.0,
           "price_new": false
         },
         {
@@ -2289,7 +2289,7 @@
           "price_min": 900.0,
           "price_max": 10293.0,
           "notes": "",
-          "price_change": -3600.0,
+          "price_change": null,
           "price_new": false
         },
         {
@@ -2299,7 +2299,7 @@
           "price_min": 2000.0,
           "price_max": 17793.0,
           "notes": "",
-          "price_change": -2500.0,
+          "price_change": 1100.0,
           "price_new": false
         },
         {
@@ -2309,7 +2309,7 @@
           "price_min": 1200.0,
           "price_max": 10593.0,
           "notes": "",
-          "price_change": -3300.0,
+          "price_change": 300.0,
           "price_new": false
         },
         {
@@ -2319,7 +2319,7 @@
           "price_min": 1500.0,
           "price_max": 7793.0,
           "notes": "",
-          "price_change": -3000.0,
+          "price_change": 600.0,
           "price_new": false
         },
         {
@@ -2329,7 +2329,7 @@
           "price_min": 1000.0,
           "price_max": 11793.0,
           "notes": "",
-          "price_change": -3500.0,
+          "price_change": 100.0,
           "price_new": false
         },
         {
@@ -2339,7 +2339,7 @@
           "price_min": 2000.0,
           "price_max": 10293.0,
           "notes": "",
-          "price_change": -2500.0,
+          "price_change": 1100.0,
           "price_new": false
         },
         {
@@ -2349,7 +2349,7 @@
           "price_min": 1523.0,
           "price_max": 16770.0,
           "notes": "",
-          "price_change": -2977.0,
+          "price_change": 623.0,
           "price_new": false
         },
         {
@@ -2359,7 +2359,7 @@
           "price_min": 1300.0,
           "price_max": 6793.0,
           "notes": "",
-          "price_change": -3200.0,
+          "price_change": 400.0,
           "price_new": false
         },
         {
@@ -2369,7 +2369,7 @@
           "price_min": 800.0,
           "price_max": 8793.0,
           "notes": "",
-          "price_change": -3700.0,
+          "price_change": -100.0,
           "price_new": false
         },
         {
@@ -2379,7 +2379,7 @@
           "price_min": 900.0,
           "price_max": 11793.0,
           "notes": "",
-          "price_change": -3600.0,
+          "price_change": null,
           "price_new": false
         },
         {
@@ -2389,7 +2389,7 @@
           "price_min": 2500.0,
           "price_max": 9293.0,
           "notes": "",
-          "price_change": -2000.0,
+          "price_change": 1600.0,
           "price_new": false
         },
         {
@@ -2399,7 +2399,7 @@
           "price_min": 1500.0,
           "price_max": 12593.0,
           "notes": "",
-          "price_change": -3000.0,
+          "price_change": 600.0,
           "price_new": false
         },
         {
@@ -2409,7 +2409,7 @@
           "price_min": 800.0,
           "price_max": 16793.0,
           "notes": "",
-          "price_change": -3700.0,
+          "price_change": -100.0,
           "price_new": false
         },
         {
@@ -2419,7 +2419,7 @@
           "price_min": 800.0,
           "price_max": 5293.0,
           "notes": "",
-          "price_change": -3700.0,
+          "price_change": -100.0,
           "price_new": false
         },
         {
@@ -2429,7 +2429,7 @@
           "price_min": 1500.0,
           "price_max": 10293.0,
           "notes": "",
-          "price_change": -3000.0,
+          "price_change": 600.0,
           "price_new": false
         },
         {
@@ -2439,7 +2439,7 @@
           "price_min": 1700.0,
           "price_max": 6093.0,
           "notes": "",
-          "price_change": -2800.0,
+          "price_change": 800.0,
           "price_new": false
         },
         {
@@ -2449,7 +2449,7 @@
           "price_min": 673.0,
           "price_max": 1356.0,
           "notes": "",
-          "price_change": -3827.0,
+          "price_change": -227.0,
           "price_new": false
         },
         {
@@ -2459,7 +2459,7 @@
           "price_min": 1999.0,
           "price_max": 3793.0,
           "notes": "",
-          "price_change": -2501.0,
+          "price_change": 1099.0,
           "price_new": false
         },
         {
@@ -2469,7 +2469,7 @@
           "price_min": 1000.0,
           "price_max": 10793.0,
           "notes": "",
-          "price_change": -3500.0,
+          "price_change": 100.0,
           "price_new": false
         },
         {
@@ -2479,17 +2479,7 @@
           "price_min": 4000.0,
           "price_max": 8793.0,
           "notes": "",
-          "price_change": -500.0,
-          "price_new": false
-        },
-        {
-          "operator": "Telmore",
-          "model": "Oppo Find X10 Pro Max",
-          "storage": "",
-          "price_min": 4500.0,
-          "price_max": 10793.0,
-          "notes": "",
-          "price_change": null,
+          "price_change": 3100.0,
           "price_new": false
         },
         {
@@ -2499,7 +2489,17 @@
           "price_min": 900.0,
           "price_max": 2793.0,
           "notes": "",
-          "price_change": -3600.0,
+          "price_change": null,
+          "price_new": false
+        },
+        {
+          "operator": "Telmore",
+          "model": "Oppo Find X10 Pro Max",
+          "storage": "",
+          "price_min": 4500.0,
+          "price_max": 10793.0,
+          "notes": "",
+          "price_change": 3600.0,
           "price_new": false
         }
       ],
@@ -3319,7 +3319,7 @@
           "model": "Samsung Galaxy A17",
           "storage": "200GB",
           "price_min": 1999.0,
-          "price_max": 2642.0,
+          "price_max": 3699.0,
           "notes": "",
           "price_change": 700.0,
           "price_new": false
@@ -3391,7 +3391,32 @@
       ]
     }
   },
-  "news": [],
+  "news": [
+    {
+      "operator": "3",
+      "headline": "Apples 27.3-oppdateringer er sluppet til iPhone, iPad, Watch og TV",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaTUxY2xoSzVkZFB3V1pZbUh4WHczaVdPbFI3eEthcnZJN0FKQ0dhRDU2a2UyMUxLODdCWFAtOG1mRVJacFQxYzkzWXFqRFk2LW13eTMwcjlYeWNjdXJBWGYxVEdYaXZDc1FBZHU2UXh6ZGs4bWMwbzROUnYtNVMxbmxsdzRmOWUtaEcw?oc=5",
+      "published": "2026-12-15",
+      "source": "Lyd & Bilde",
+      "snippet": ""
+    },
+    {
+      "operator": "3",
+      "headline": "Colombia - Danmark live resultat, H2H og lagoppstilling",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5yaFNuRWk5TkpkY19LeGgza0J2cWVXRG5NVFBBQ2dXazQzdEJSbTFuT0JYMXViSlVfdDcxRVZzM19Hc0JGNk1TNUJBQmxnYUV5SzRpN3FKSWQzNS02MFB5dk4wSTNOblBpS2RtRGZMa243NDVWZ1lz?oc=5",
+      "published": "2026-12-15",
+      "source": "Sofascore",
+      "snippet": ""
+    },
+    {
+      "operator": "Telenor",
+      "headline": "Telia legger mobilsatsing på is",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGw3S3JlMlRSWDRyZHBTVENCcDZadXNZNGZud0VHR1lNY2VwWnZIbjFBVlBRb3BtWVBwa3BjUW1fZEI4RUpUa001OW41TW9wNHBmOHl2cUh2Z1BHVkowVDF4blJZOWhlN3F2YkxWaUpTYUpXejdwcUxKSlNlZHNaWG5IRQ?oc=5",
+      "published": "2026-12-15",
+      "source": "digi.no",
+      "snippet": ""
+    }
+  ],
   "roaming": [
     {
       "operator": "Telenor",
